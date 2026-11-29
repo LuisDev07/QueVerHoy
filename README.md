@@ -1,4 +1,14 @@
-# QueVerHoy
+<p align="center">
+  <img src="./static/img/QueVerHoy.svg" alt="Logo de QueVerHoy" width="120" />
+</p>
+
+<h1 align="center">QueVerHoy</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
 QueVerHoy es un sitio web estático que organiza enlaces a páginas externas relacionadas con películas, series y anime. Su propósito es servir como directorio; no es una plataforma de streaming.
 
