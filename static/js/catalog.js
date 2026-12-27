@@ -44,13 +44,14 @@ const platforms = [
     categories: ["movies"],
     url: "https://ww3.gnulahd.nu/",
     description: "Peliculas y series en streaming mucho mas."
-  }
-   {
+  },
+  {
     name: "Sololatino",
     categories: ["movies"],
     url: "https://sololatino.net/",
     description: "Anime, Peliculas y series en streaming mucho mas."
   }
+   
 ];
 
 function createPlatformCard(platform, categoryName, iconPath) {
