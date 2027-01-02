@@ -51,7 +51,7 @@ const platforms = [
     url: "https://sololatino.net/",
     description: "Anime, Peliculas y series en streaming mucho mas."
   },
-.
+
   {
     name: "cuevanas3",
     categories: ["movies"],
