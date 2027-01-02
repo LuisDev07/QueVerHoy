@@ -51,13 +51,23 @@ const platforms = [
     url: "https://sololatino.net/",
     description: "Anime, Peliculas y series en streaming mucho mas."
   },
+.
   {
     name: "cuevanas3",
     categories: ["movies"],
     url: "https://cuevanas3.pro/",
     description: "Peliculas y series en streaming mucho mas."
+  }, 
+
+ {
+    name: "pelisforte",
+    categories: ["movies"],
+    url: "https://www2.pelisforte.se/",
+    description: "Peliculas y series en streaming mucho mas."
   }
    
+
+
 ];
 
 function createPlatformCard(platform, categoryName, iconPath) {
